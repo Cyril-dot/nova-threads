@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop / Products</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <div class="navigation_container">
+        <header>
+        <img src="images/logo.png" alt="" class="logo">
+        <nav>
+            <ul class="navlinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="category.html">Categories</a></li>
+                <li><a href="about.html">About-Us</a></li>
+                <li><a href="faq.html">Faq's</a></li>
+                <li><a href="contact.html"><button>Contact Us</button></a></li>
+                <li onclick="showSidebar()"><a href="#"><ion-icon name="menu-outline"></ion-icon></a></li>
+            </ul>
+            <ul class="sidebar">
+                <li onclick="closeSidebar()"><a href="#"><ion-icon name="close-outline"></ion-icon></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="category.html">Categories</a></li>
+                <li><a href="faq.html">FAQ's</a></li>
+                <li><a href="about.html">About-Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <img src="images/logo.png" alt="" >
+            </ul>
+        </nav>
+    </header>
+    </div>
+
+
+
+    <div class="header">
+       <h1>Our Collection</h1>
+        <p>Explore carefully selected fashion pieces made to match your style at discounted <span class="discountPrice">PRICES</span>.</p>
+    </div>
+
+   <div class="container">
+
+    <div class="card card1">
+        <div class="card-badge">Hot Deal</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://m.media-amazon.com/images/I/81bQlCFj5IL._AC_UY1000_.jpg');"></div>
+        <div class="card-content">
+            <p class="card-category">Women • Dresses</p>
+            <h2 class="card-title">Silk Evening Gown</h2>
+            <div class="card-rating">★★★★★ <span>(4.9 · 210 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$180.00</span>
+                $135.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card2">
+        <div class="card-badge">New Arrival</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://www.upfrica.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMDBnQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--69e719873cb82e4cad626ef23d3cabef271c4566/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2REdOdmJuWmxjblE2Q1hkbFluQT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--6ebee877eb446e7a3476cc7c3aed153245b974c5/tote-bag-set-for-women-6-pieces-pu-luxury-leather-purse-key-shoulder-bag-handbag.webp?h=1400');"></div>
+        <div class="card-content">
+            <p class="card-category">Accessories • Bags</p>
+            <h2 class="card-title">Luxury Leather Handbag</h2>
+            <div class="card-rating">★★★★☆ <span>(4.6 · 164 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$220.00</span>
+                $179.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card3">
+        <div class="card-badge">Best Seller</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://ae-pic-a1.aliexpress-media.com/kf/Sb0f780a358ea4a6ba69ddf57886109abk/Fashion-Mens-Gold-Stainless-Steel-Watches-Luxury-Minimalist-Quartz-Wrist-Watch-Men-Business-Casual-Calendar-Watch.jpg_640x640Q90.jpg_.webp');"></div>
+        <div class="card-content">
+            <p class="card-category">Watches • Luxury</p>
+            <h2 class="card-title">Minimalist Gold Wristwatch</h2>
+            <div class="card-rating">★★★★★ <span>(4.8 · 302 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$150.00</span>
+                $119.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card4">
+        <div class="card-badge">Trending</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dwc34b14c0/images/Titan/Catalog/90086KM02J_1.jpg?sw=600&sh=600');"></div>
+        <div class="card-content">
+            <p class="card-category">Watches • Men</p>
+            <h2 class="card-title">Chronograph Steel Watch</h2>
+            <div class="card-rating">★★★★☆ <span>(4.5 · 187 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$210.00</span>
+                $165.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card5">
+        <div class="card-badge">Editor’s Pick</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://image.made-in-china.com/2f0j00wcTbFAdIGhqW/Custom-Formal-Suits-Business-Suits-Wool-Blazer-Suit-Pants-Men-Wedding-Suit-Party-Men-Suits.webp');"></div>
+        <div class="card-content">
+            <p class="card-category">Men • Formal Wear</p>
+            <h2 class="card-title">Tailored Formal Suit</h2>
+            <div class="card-rating">★★★★★ <span>(4.9 · 98 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$320.00</span>
+                $269.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card6">
+        <div class="card-badge">Sporty</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://img.drz.lazcdn.com/static/lk/p/ee76ce6272131295acdb04f565f66c20.jpg_720x720q80.jpg');"></div>
+        <div class="card-content">
+            <p class="card-category">Footwear • Sneakers</p>
+            <h2 class="card-title">Casual White Sneakers</h2>
+            <div class="card-rating">★★★★☆ <span>(4.4 · 410 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$120.00</span>
+                $89.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card7">
+        <div class="card-badge">Essential</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://images-cdn.ubuy.co.in/63ffc7f7bd395f4c1657fe24-g-favor-travel-backpack-extra-large.jpg');"></div>
+        <div class="card-content">
+            <p class="card-category">Accessories • Travel</p>
+            <h2 class="card-title">Canvas Travel Backpack</h2>
+            <div class="card-rating">★★★★☆ <span>(4.6 · 278 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$85.00</span>
+                $65.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card8">
+        <div class="card-badge">Street Style</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://s.alicdn.com/@sc04/kf/H0fe5f98eab7447958ff4f766771cb7c0W/Summer-Pure-Cotton-Manufacturer-Round-Neck-T-shirts-Premium-Brand-Embroidered-Label-for-Men-s-Tshirt.jpg_300x300.jpg');"></div>
+        <div class="card-content">
+            <p class="card-category">Clothing • Tops</p>
+            <h2 class="card-title">Premium Cotton T-Shirt</h2>
+            <div class="card-rating">★★★★☆ <span>(4.3 · 356 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$45.00</span>
+                $29.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card9">
+        <div class="card-badge">Luxury</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://glamshell.in/cdn/shop/files/jewellery-set-fashion-inlaid-diamond-pendant-multilayer-pearl-necklace-women-glamshell-4.jpg?v=1749990548');"></div>
+        <div class="card-content">
+            <p class="card-category">Jewelry • Women</p>
+            <h2 class="card-title">Elegant Pearl Necklace</h2>
+            <div class="card-rating">★★★★★ <span>(4.9 · 132 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$160.00</span>
+                $125.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card10">
+        <div class="card-badge">Trending</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://cdn.shopify.com/s/files/1/0064/0116/3316/files/windsford-02_1.jpg?v=1608116146');"></div>
+        <div class="card-content">
+            <p class="card-category">Footwear • Formal</p>
+            <h2 class="card-title">Classic Leather Oxford Shoes</h2>
+            <div class="card-rating">★★★★☆ <span>(4.5 · 204 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$140.00</span>
+                $109.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+
+     <div class="card card1">
+        <div class="card-badge">Hot Deal</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://paulaindress.com/image/cache/catalog/incrediblestories/is-garnet-bracelet-01-700x1050-product_thumb.jpg');"></div>
+        <div class="card-content">
+            <p class="card-category">Women • Dresses</p>
+            <h2 class="card-title">Silk Evening Gown</h2>
+            <div class="card-rating">★★★★★ <span>(4.9 · 210 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$180.00</span>
+                $135.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card2">
+    <div class="card-badge">Limited Stock</div>
+    <div class="card-wishlist">♥</div>
+    <div class="card-image" style="background-image: url('https://www.luxlair.com/cdn/shop/files/294271648116-brownmk-gold-gds2.jpg?v=1762010745&width=2560');"></div>
+    <div class="card-content">
+        <p class="card-category">Women • Accessories</p>
+        <h2 class="card-title">Signature Crossbody Bag</h2>
+        <div class="card-rating">★★★★★ <span>(4.9 · 221 reviews)</span></div>
+        <div class="card-price">
+            <span class="old-price">$195.00</span>
+            $149.00
+        </div>
+        <a href="#" class="card-btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card card3">
+    <div class="card-badge">Editor’s Pick</div>
+    <div class="card-wishlist">♥</div>
+    <div class="card-image" style="background-image: url('https://gh.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/83/4982003/1.jpg?8864');"></div>
+    <div class="card-content">
+        <p class="card-category">Men • Watches</p>
+        <h2 class="card-title">Classic Leather Strap Watch</h2>
+        <div class="card-rating">★★★★☆ <span>(4.6 · 178 reviews)</span></div>
+        <div class="card-price">
+            <span class="old-price">$165.00</span>
+            $129.00
+        </div>
+        <a href="#" class="card-btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card card4">
+    <div class="card-badge">New Season</div>
+    <div class="card-wishlist">♥</div>
+    <div class="card-image" style="background-image: url('https://www.montecarlo.in/cdn/shop/products/201824FW-1-7_8.jpg?v=1705578517');"></div>
+    <div class="card-content">
+        <p class="card-category">Men • Footwear</p>
+        <h2 class="card-title">Premium Leather Chelsea Boots</h2>
+        <div class="card-rating">★★★★★ <span>(4.8 · 143 reviews)</span></div>
+        <div class="card-price">
+            <span class="old-price">$240.00</span>
+            $189.00
+        </div>
+        <a href="#" class="card-btn">Buy Now</a>
+    </div>
+</div>
+
+
+    <div class="card card5">
+        <div class="card-badge">Editor’s Pick</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZuWhiir7JsX0mjB5CAGcrJPmkDX45qsWlOg&s');"></div>
+        <div class="card-content">
+            <p class="card-category">Men • Formal</p>
+            <h2 class="card-title">Tailored Three-Piece Suit</h2>
+            <div class="card-rating">★★★★★ <span>(4.9 · 98 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$320.00</span>
+                $269.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card6">
+        <div class="card-badge">Sporty</div>
+        <div class="card-wishlist">♥</div>
+        <div class="card-image" style="background-image: url('https://www.bogartman.com/cdn/shop/files/9_a6e369a1-dd31-45f5-b1dc-9314241398a7.jpg?v=1736937509&width=416');"></div>
+        <div class="card-content">
+            <p class="card-category">Footwear • Sneakers</p>
+            <h2 class="card-title">Urban White Sneakers</h2>
+            <div class="card-rating">★★★★☆ <span>(4.4 · 410 reviews)</span></div>
+            <div class="card-price">
+                <span class="old-price">$120.00</span>
+                $89.00
+            </div>
+            <a href="#" class="card-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card card13">
+    <div class="card-badge">Heritage</div>
+    <div class="card-wishlist">♥</div>
+    <div class="card-image" style="background-image: url('https://cdn.shopify.com/s/files/1/0471/9611/1013/files/Screenshot_2024-01-15_at_6.30.24_PM_480x480.png?v=1705364280');"></div>
+    <div class="card-content">
+        <p class="card-category">Accessories • African Wear</p>
+        <h2 class="card-title">Kente-Inspired Statement Sunglasses</h2>
+        <div class="card-rating">★★★★★ <span>(4.8 · 154 reviews)</span></div>
+        <div class="card-price">
+            <span class="old-price">$90.00</span>
+            $62.00
+        </div>
+        <a href="#" class="card-btn">Buy Now</a>
+    </div>
+</div>
+
+<div class="card card14">
+    <div class="card-badge">Afro Chic</div>
+    <div class="card-wishlist">♥</div>
+    <div class="card-image" style="background-image: url('https://ae01.alicdn.com/kf/Sff706d2c999d4725b0c5532cb88b6a680/African-Women-Block-Heels-Shoes-With-Match-Purse-Bag-Ankara-Material-Nigeria-Design-Pointed-Toe-Shoes.jpg');"></div>
+    <div class="card-content">
+        <p class="card-category">Women • Traditional Footwear</p>
+        <h2 class="card-title">Ankara Print Block Heels</h2>
+        <div class="card-rating">★★★★☆ <span>(4.6 · 212 reviews)</span></div>
+        <div class="card-price">
+            <span class="old-price">$140.00</span>
+            $105.00
+        </div>
+        <a href="#" class="card-btn">Buy Now</a>
+    </div>
+</div>
+
+</div>
+
+   <div class="header">
+    <h1>Everyday Clothing Collection</h1>
+    <p>Explore stylish and comfortable outfits for everyone, perfect for daily wear.</p>
+</div>
+
+<div class="daily_clothes">
+
+   <div class="daily_container">
+    <div class="product-list">
+
+        <div class="product" data-price="25">
+            <div class="img">
+                <img src="https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/C83639s5.jpg?im=Resize,width=750" alt="">
+            </div>
+            <div class="info">
+                <h3>Classic White T-Shirt</h3>
+                <p>$25</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="40">
+            <div class="img">
+                <img src="https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/206781s.jpg?im=Resize,width=750" alt="">
+            </div>
+            <div class="info">
+                <h3>Denim Blue Jeans</h3>
+                <p>$40</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="30">
+            <div class="img">
+                <img src="https://www.yiume.com/cdn/shop/files/1_0000s_0008_1_0008__-14_png.jpg?v=1706864542" alt="">
+            </div>
+            <div class="info">
+                <h3>Casual Hoodie</h3>
+                <p>$30</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="55">
+            <div class="img">
+                <img src="https://m.media-amazon.com/images/I/81Zevv9xImL._AC_SL1500_.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Leather Belt</h3>
+                <p>$55</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="35">
+            <div class="img">
+                <img src="https://moncrochet.com/cdn/shop/files/WOST0021_1.jpg?v=1716836958&width=3600" alt="">
+            </div>
+            <div class="info">
+                <h3>Chic Crop Top</h3>
+                <p>$35</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="60">
+            <div class="img">
+                <img src="https://pacanva.com/cdn/shop/products/IMG_1428.jpg?v=1664551764&width=1000" alt="">
+            </div>
+            <div class="info">
+                <h3>Canvas Travel Backpack</h3>
+                <p>$60</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="45">
+            <div class="img">
+                <img src="https://images-cdn.ubuy.co.in/668896424dc72b4e99558503-men-s-breathable-lace-up-casual-sneakers.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Casual Sneakers</h3>
+                <p>$45</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="50">
+            <div class="img">
+                <img src="https://smart.dhgate.com/wp-content/uploads/2025/09/81uunrKHT3L._UY1000_-3.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Summer Skirt</h3>
+                <p>$50</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="70">
+            <div class="img">
+                <img src="https://www.boderry.com/cdn/shop/products/8_d7ea6832-be98-42f4-9f93-307972b76e43.jpg?v=1676291702&width=800" alt="">
+            </div>
+            <div class="info">
+                <h3>Elegant Leather Watch</h3>
+                <p>$70</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="25">
+            <div class="img">
+                <img src="https://gh.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/61/789042/1.jpg?7399" alt="">
+            </div>
+            <div class="info">
+                <h3>Plain V-Neck T-Shirt</h3>
+                <p>$25</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="55">
+            <div class="img">
+                <img src="https://images.hugoboss.com/is/image/boss/hbeu50485788_294_350?$re_fullPageZoom$&qlt=85&fit=crop,1&align=1,1&bgcolor=ebebeb&lastModified=1765966858000&wid=1200&hei=1818" alt="">
+            </div>
+            <div class="info">
+                <h3>Slim Fit Chinos</h3>
+                <p>$55</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="80">
+            <div class="img">
+                <img src="https://therealleathercompany.com/cdn/shop/collections/leather-sling-bags.jpg?v=1712050964" alt="">
+            </div>
+            <div class="info">
+                <h3>Leather Sling Bag</h3>
+                <p>$80</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="35">
+            <div class="img">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeTDzuHT_KDuLjnr_t4B4xqt1QHGjErJ4ltA&s" alt="">
+            </div>
+            <div class="info">
+                <h3>Cotton Polo Shirt</h3>
+                <p>$35</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="45">
+            <div class="img">
+                <img src="https://www.upfrica.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNU1SQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--cb233dba49eb8608723956d71edbf75d6d7ef3b1/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2REdOdmJuWmxjblE2Q1hkbFluQT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--6ebee877eb446e7a3476cc7c3aed153245b974c5/mens-trousers-pants-joggers-for-men.jpg?h=1400" alt="">
+            </div>
+            <div class="info">
+                <h3>Jogger Pants</h3>
+                <p>$45</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="90">
+            <div class="img">
+                <img src="https://www.watchesofespionage.com/cdn/shop/articles/Watch-641.jpg?v=1678715874&width=1100" alt="">
+            </div>
+            <div class="info">
+                <h3>Leather Strap Watch</h3>
+                <p>$90</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="60">
+            <div class="img">
+                <img src="https://www.steelecanvas.com/cdn/shop/files/SteeleCanvas_ContentShoot-268.jpg?v=1713302739" alt="">
+            </div>
+            <div class="info">
+                <h3>Canvas Tote Bag</h3>
+                <p>$60</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="30">
+            <div class="img">
+                <img src="https://timecatcherco.com/cdn/shop/files/1_5fe30d6e-0166-4293-88a9-e43dd2602528.jpg?v=1729255812" alt="">
+            </div>
+            <div class="info">
+                <h3>Striped Long Sleeve Shirt</h3>
+                <p>$30</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="55">
+            <div class="img">
+                <img src="https://i5.walmartimages.com/asr/421940e7-b778-492a-b3de-c73c9bef4c4a.42f60c58d92da72bd4bde0d496ff53f7.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF" alt="">
+            </div>
+            <div class="info">
+                <h3>Slip-On Sneakers</h3>
+                <p>$55</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="70">
+            <div class="img">
+                <img src="https://cdn.celticandco.com/cdn-cgi/image/w=1334,q=80,f=auto/original/190287.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Leather Crossbody Bag</h3>
+                <p>$70</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product" data-price="40">
+            <div class="img">
+                <img src="https://img01.ztat.net/article/spp-media-p1/9b430a6d6d223d81921d6a860aa4cd20/fc62916fc1d34fd1bc92e9b87bd40e71.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Basic Hoodie</h3>
+                <p>$40</p>
+            </div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+
+<div class="header">
+    <h1>Effortless Style for Every Day</h1>
+    <p>Discover the latest looks that blend comfort, trend, and versatility for all your daily outfits.</p>
+</div>
+
+
+<div class="hero_section_container">
+    <div class="hero_section">
+        <section class="hero">
+            <h1 class="hero-message">
+            <div>Discover Quality Fashion</div>
+            <div>For Everyday Living</div>
+            </h1>
+            <p class="under-hero">Shop carefully selected clothing and accessories designed for comfort, style, and everyday wear.</p>
+            <div class="button-list">
+            <button class="primary">Shop Nows</button>
+            <button>View Collections</button>
+            </div>
+        </section>
+        <picture class="promo-art">
+            <img src="https://png.pngtree.com/thumb_back/fh260/background/20240410/pngtree-fashion-clothing-on-hangers-at-the-show-image_15653988.jpg" height="800" width="800" alt="a random doodle">
+        </picture>
+</div>
+</div>
+
+<div class="subheader">
+    <p>Featured Brands.</p>
+</div>
+<div class="brand_collection">
+         <section class="featured-brands">
+        <div class="brands-container">
+            <!-- Brand 1: Nike -->
+            <a href="https://www.nike.com" target="_blank" class="brand-link">
+                <div class="brand-circle brand-nike">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" 
+                         alt="Nike" 
+                         class="brand-img"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#111\'>N</div>';">
+                </div>
+                <div class="brand-name">Nike</div>
+            </a>
+            
+
+             <a href="https://www2.hm.com/en_us/index.html" target="_blank" class="brand-link">
+                <div class="brand-circle brand-nike">
+                    <img src="https://download.logo.wine/logo/H%26M/H%26M-Logo.wine.png" 
+                         alt="h&m" 
+                         class="brand-img"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#111\'>N</div>';">
+                </div>
+                <div class="brand-name">H & M</div>
+            </a>
+            
+             <a href="https://www.uniqlo.com/us/en/?srsltid=AfmBOooNdJqot55u_phukxYYPE1tXj8HNDA2x5GGSGDE7gnBnxU-rvPm" target="_blank" class="brand-link">
+                <div class="brand-circle brand-nike">
+                    <img src="https://toppng.com/uploads/preview/uniqlo-logo-vector-11573942521rp32cmu2vg.png" 
+                         alt="uniqlo" 
+                         class="brand-img"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#111\'>N</div>';">
+                </div>
+                <div class="brand-name">Uniqlo</div>
+            </a>
+            
+
+
+            <!-- Brand 2: Adidas -->
+            <a href="https://www.adidas.com" target="_blank" class="brand-link">
+                <div class="brand-circle brand-adidas">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" 
+                         alt="Adidas" 
+                         class="brand-img"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#000\'>A</div>';">
+                </div>
+                <div class="brand-name">Adidas</div>
+            </a>
+            
+            <!-- Brand 3: Apple -->
+            <a href="https://www.gucci.com/us/en/?srsltid=AfmBOopA4V2rbzdFoURwnJboxsUUs6watm20IZLs0i7PCiYGqbcAHCX2" target="_blank" class="brand-link">
+                <div class="brand-circle brand-apple">
+                    <img src="https://1000logos.net/wp-content/uploads/2017/01/Gucci-Logo.png" 
+                         alt="Gucci" 
+                         class="brand-img"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#999\'>A</div>';">
+                </div>
+                <div class="brand-name">Gucci</div>
+            </a>
+        
+            
+            <!-- Brand 5: Levi's -->
+            <a href="https://www.levi.com" target="_blank" class="brand-link">
+                <div class="brand-circle brand-levis">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Levi%27s_logo.svg/1280px-Levi%27s_logo.svg.png" 
+                         alt="Levi's" 
+                         class="brand-img"
+                         style="filter: brightness(0) invert(1);"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#072e5c;color:white\'>L</div>';">
+                </div>
+                <div class="brand-name">Levi's</div>
+            </a>
+            
+            <!-- Brand 6: Zara -->
+            <a href="https://www.zara.com" target="_blank" class="brand-link">
+                <div class="brand-circle brand-zara">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Zara_Logo.svg" 
+                         alt="Zara" 
+                         class="brand-img"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'brand-fallback\' style=\'background-color:#000\'>Z</div>';">
+                </div>
+                <div class="brand-name">Zara</div>
+            </a>
+        </div>
+    </section>
+</div>
+
+
+
+    <div class="footer_section">
+        <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <p style="color: #ccc; line-height: 1.6;">Your premier destination for fashionable clothing and accessories. Quality meets style in every piece.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Sale</a></li>
+                <li><a href="category.html">Collections</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="faq.html">Shipping Info</a></li>
+                <li><a href="faq.html">Returns & Exchanges</a></li>
+                <li><a href="faq.html">FAQs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Newsletter</h3>
+            <p style="color: #ccc; margin-bottom: 15px;">Subscribe for updates and exclusive offers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2025 NOVA THREADS. All rights reserved.</p>
+        <div class="payment-methods">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-amex"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-apple-pay"></i>
+        </div>
+    </div>
+</footer>
+</div>
+</body>
+</html>

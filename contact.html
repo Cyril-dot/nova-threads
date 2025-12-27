@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <style>
+  
+    </style>
+</head>
+<body>
+ <div class="navigation_container">
+        <header>
+        <img src="images/logo.png" alt="" class="logo">
+        <nav>
+            <ul class="navlinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="category.html">Categories</a></li>
+                <li><a href="about.html">About-Us</a></li>
+                <li><a href="faq.html">Faq's</a></li>
+                <li><a href="contact.html"><button>Contact Us</button></a></li>
+                <li onclick="showSidebar()"><a href="#"><ion-icon name="menu-outline"></ion-icon></a></li>
+            </ul>
+            <ul class="sidebar">
+                <li onclick="closeSidebar()"><a href="#"><ion-icon name="close-outline"></ion-icon></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="category.html">Categories</a></li>
+                <li><a href="faq.html">FAQ's</a></li>
+                <li><a href="about.html">About-Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <img src="images/logo.png" alt="" >
+            </ul>
+        </nav>
+    </header>
+    </div>
+
+    <div class="container">
+        <div class="hero-section">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-form-section">
+                <h2>Send Us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name">
+                        <span class="error-message">Please enter your name</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com">
+                        <span class="error-message">Please enter a valid email address</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" placeholder="Tell us what's on your mind..."></textarea>
+                        <span class="error-message">Please enter your message (at least 10 characters)</span>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <div class="success-message" id="successMessage">
+                        ✓ Thank you! Your message has been sent successfully. We'll get back to you soon.
+                    </div>
+                </form>
+            </div>
+
+            <div class="contact-info-section">
+                <div class="info-card">
+                    <h3>
+                        <div class="info-icon">📧</div>
+                        Contact Information
+                    </h3>
+                    <div class="info-item">
+                        <span class="info-label">Email:</span>
+                        <span class="info-value"><a href="mailto:hello@yourstore.com">hello@yourstore.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Phone:</span>
+                        <span class="info-value"><a href="tel:+233123456789">+233 123 456 789</a></span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Address:</span>
+                        <span class="info-value">123 Fashion Street, Accra, Ghana</span>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>
+                        <div class="info-icon">🕐</div>
+                        Business Hours
+                    </h3>
+                    <table class="hours-table">
+                        <tr>
+                            <td class="day">Monday - Friday</td>
+                            <td class="time">9:00 AM - 6:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td class="day">Saturday</td>
+                            <td class="time">10:00 AM - 4:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td class="day">Sunday</td>
+                            <td class="time">Closed</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="info-card">
+                    <h3>
+                        <div class="info-icon">🌐</div>
+                        Follow Us
+                    </h3>
+                    <p style="margin-bottom: 15px; color: #1F1F38;">Stay connected with us on social media for updates, new arrivals, and exclusive offers!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="Facebook">f</a>
+                        <a href="#" class="social-icon" title="Instagram">📷</a>
+                        <a href="#" class="social-icon" title="Twitter">🐦</a>
+                        <a href="#" class="social-icon" title="Pinterest">P</a>
+                        <a href="#" class="social-icon" title="TikTok">♪</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+      <div class="footer_section">
+        <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <p style="color: #ccc; line-height: 1.6;">Your premier destination for fashionable clothing and accessories. Quality meets style in every piece.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Sale</a></li>
+                <li><a href="category.html">Collections</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="faq.html">Shipping Info</a></li>
+                <li><a href="faq.html">Returns & Exchanges</a></li>
+                <li><a href="faq.html">FAQs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Newsletter</h3>
+            <p style="color: #ccc; margin-bottom: 15px;">Subscribe for updates and exclusive offers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2025 NOVA THREADS. All rights reserved.</p>
+        <div class="payment-methods">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-amex"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-apple-pay"></i>
+        </div>
+    </div>
+</footer>
+</div>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const messageInput = document.getElementById('message');
+        const successMessage = document.getElementById('successMessage');
+
+        // Email validation regex
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        // Validation functions
+        function validateName() {
+            const value = nameInput.value.trim();
+            const formGroup = nameInput.closest('.form-group');
+            
+            if (value.length === 0) {
+                formGroup.classList.add('error');
+                return false;
+            } else {
+                formGroup.classList.remove('error');
+                return true;
+            }
+        }
+
+        function validateEmail() {
+            const value = emailInput.value.trim();
+            const formGroup = emailInput.closest('.form-group');
+            
+            if (!emailRegex.test(value)) {
+                formGroup.classList.add('error');
+                return false;
+            } else {
+                formGroup.classList.remove('error');
+                return true;
+            }
+        }
+
+        function validateMessage() {
+            const value = messageInput.value.trim();
+            const formGroup = messageInput.closest('.form-group');
+            
+            if (value.length < 10) {
+                formGroup.classList.add('error');
+                return false;
+            } else {
+                formGroup.classList.remove('error');
+                return true;
+            }
+        }
+
+        // Real-time validation
+        nameInput.addEventListener('blur', validateName);
+        emailInput.addEventListener('blur', validateEmail);
+        messageInput.addEventListener('blur', validateMessage);
+
+        // Form submission
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate all fields
+            const isNameValid = validateName();
+            const isEmailValid = validateEmail();
+            const isMessageValid = validateMessage();
+            
+            if (isNameValid && isEmailValid && isMessageValid) {
+                // Show success message
+                successMessage.classList.add('show');
+                
+                // Reset form
+                form.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>

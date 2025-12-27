@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ & Help Center</title>
+    <link rel="stylesheet" href="faq.css">
+    <style>
+    
+    </style>
+</head>
+<body>
+
+     <div class="navigation_container">
+        <header>
+        <img src="images/logo.png" alt="" class="logo">
+        <nav>
+            <ul class="navlinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="category.html">Categories</a></li>
+                <li><a href="about.html">About-Us</a></li>
+                <li><a href="faq.html">Faq's</a></li>
+                <li><a href="contact.html"><button>Contact Us</button></a></li>
+                <li onclick="showSidebar()"><a href="#"><ion-icon name="menu-outline"></ion-icon></a></li>
+            </ul>
+            <ul class="sidebar">
+                <li onclick="closeSidebar()"><a href="#"><ion-icon name="close-outline"></ion-icon></a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="category.html">Categories</a></li>
+                <li><a href="faq.html">FAQ's</a></li>
+                <li><a href="about.html">About-Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <img src="images/logo.png" alt="" >
+            </ul>
+        </nav>
+    </header>
+    </div>
+
+    <div class="container">
+        
+
+        <div class="faq-section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="accordion">
+                <div class="accordion-item" data-category="shipping">
+                    <div class="accordion-header">
+                        <div class="accordion-question">Do you deliver nationwide?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Yes! We deliver to all regions across Ghana. We also offer international shipping to over 30 countries worldwide.</p>
+                            <p><strong>Domestic Shipping:</strong> All major cities and towns in Ghana</p>
+                            <p><strong>International Shipping:</strong> Available to USA, UK, Canada, most European countries, and select African nations. Shipping costs vary based on destination and are calculated at checkout.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="payment">
+                    <div class="accordion-header">
+                        <div class="accordion-question">What payment methods do you accept?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>We accept a variety of secure payment methods for your convenience:</p>
+                            <ul>
+                                <li>Credit & Debit Cards (Visa, Mastercard, Amex)</li>
+                                <li>Mobile Money (MTN, Vodafone, AirtelTigo)</li>
+                                <li>PayPal</li>
+                                <li>Bank Transfer</li>
+                                <li>Cash on Delivery (select locations only)</li>
+                            </ul>
+                            <p>All payments are processed securely through encrypted channels to protect your information.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="shipping">
+                    <div class="accordion-header">
+                        <div class="accordion-question">How long does delivery take?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Delivery times vary depending on your location:</p>
+                            <ul>
+                                <li><strong>Accra & Tema:</strong> 1-2 business days</li>
+                                <li><strong>Major Cities:</strong> 2-4 business days</li>
+                                <li><strong>Other Regions:</strong> 4-7 business days</li>
+                                <li><strong>International:</strong> 7-21 business days depending on destination</li>
+                            </ul>
+                            <p>You'll receive a tracking number once your order ships so you can monitor its progress.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="orders">
+                    <div class="accordion-header">
+                        <div class="accordion-question">How can I track my order?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Once your order is shipped, you'll receive an email with your tracking number and a link to track your package in real-time.</p>
+                            <p>You can also log into your account on our website and view your order history and tracking information under "My Orders."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="returns">
+                    <div class="accordion-header">
+                        <div class="accordion-question">What is your return policy?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>We offer a 30-day return policy on most items. Products must be unworn, unwashed, with original tags attached.</p>
+                            <p><strong>To initiate a return:</strong></p>
+                            <ul>
+                                <li>Contact our customer service team within 30 days of delivery</li>
+                                <li>Provide your order number and reason for return</li>
+                                <li>We'll send you a return authorization and shipping label</li>
+                            </ul>
+                            <p>Refunds are processed within 5-7 business days after we receive your returned item.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="sizing">
+                    <div class="accordion-header">
+                        <div class="accordion-question">How do I find my correct size?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Each product page includes a detailed size guide with measurements. We recommend measuring yourself and comparing to our size chart for the best fit.</p>
+                            <p>If you're between sizes, we generally recommend sizing up for a more comfortable fit. Our customer service team is also happy to help you find the perfect size—just reach out!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="account">
+                    <div class="accordion-header">
+                        <div class="accordion-question">Do I need an account to place an order?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>No, you can checkout as a guest. However, creating an account offers several benefits:</p>
+                            <ul>
+                                <li>Faster checkout for future orders</li>
+                                <li>Order history and tracking</li>
+                                <li>Save multiple shipping addresses</li>
+                                <li>Early access to sales and promotions</li>
+                                <li>Wishlist functionality</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item" data-category="products">
+                    <div class="accordion-header">
+                        <div class="accordion-question">Are your products sustainable?</div>
+                        <div class="accordion-icon">▼</div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Yes! Sustainability is at the core of our brand. Over 85% of our materials are sustainably sourced, including organic cotton, recycled polyester, and eco-friendly fabrics.</p>
+                            <p>We partner with ethical manufacturers, use carbon-neutral shipping, and biodegradable packaging. Visit our About Us page to learn more about our sustainability commitments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-section">
+            <h2>Return & Exchange Policy</h2>
+            <p>We want you to love your purchase! If you're not completely satisfied, we're here to help.</p>
+            
+            <h3>Return Eligibility</h3>
+            <ul>
+                <li>Items must be returned within 30 days of delivery</li>
+                <li>Products must be unworn, unwashed, and in original condition</li>
+                <li>All original tags must be attached</li>
+                <li>Items must be in original packaging when possible</li>
+            </ul>
+
+            <h3>Non-Returnable Items</h3>
+            <ul>
+                <li>Intimate apparel and swimwear (for hygiene reasons)</li>
+                <li>Final sale items marked as such</li>
+                <li>Gift cards</li>
+                <li>Items showing signs of wear or damage</li>
+            </ul>
+
+            <h3>Exchange Process</h3>
+            <p>If you'd like to exchange an item for a different size or color, please contact our customer service team. We'll do our best to accommodate exchanges based on inventory availability. Exchanges follow the same eligibility criteria as returns.</p>
+
+            <h3>Refund Timeline</h3>
+            <p>Once we receive your return, we'll inspect the item and process your refund within 5-7 business days. Refunds will be issued to your original payment method. Please allow an additional 3-5 business days for the refund to appear in your account.</p>
+        </div>
+
+        <div class="policy-section">
+            <h2>Care Instructions</h2>
+            <p>Proper care ensures your clothing stays beautiful and lasts longer. Follow these guidelines to maintain the quality of your garments.</p>
+
+            <div class="care-grid">
+                <div class="care-card">
+                    <div class="care-icon">👕</div>
+                    <h4>Washing</h4>
+                    <ul>
+                        <li>Turn garments inside out before washing</li>
+                        <li>Use cold or lukewarm water (30°C)</li>
+                        <li>Separate colors from whites</li>
+                        <li>Use mild, eco-friendly detergent</li>
+                        <li>Avoid bleach and harsh chemicals</li>
+                    </ul>
+                </div>
+
+                <div class="care-card">
+                    <div class="care-icon">💧</div>
+                    <h4>Drying</h4>
+                    <ul>
+                        <li>Air dry when possible</li>
+                        <li>Lay flat to dry for delicate items</li>
+                        <li>Use low heat if machine drying</li>
+                        <li>Remove promptly to prevent wrinkles</li>
+                        <li>Avoid direct sunlight for dark colors</li>
+                    </ul>
+                </div>
+
+                <div class="care-card">
+                    <div class="care-icon">🔥</div>
+                    <h4>Ironing</h4>
+                    <ul>
+                        <li>Check fabric label for temperature</li>
+                        <li>Iron inside out to prevent shine</li>
+                        <li>Use steam for stubborn wrinkles</li>
+                        <li>Avoid ironing prints or embellishments</li>
+                        <li>Hang immediately after ironing</li>
+                    </ul>
+                </div>
+
+                <div class="care-card">
+                    <div class="care-icon">🗄️</div>
+                    <h4>Storage</h4>
+                    <ul>
+                        <li>Store in a cool, dry place</li>
+                        <li>Use padded hangers for delicates</li>
+                        <li>Fold heavy knits to prevent stretching</li>
+                        <li>Keep away from direct sunlight</li>
+                        <li>Use breathable garment bags</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 40px;">Fabric-Specific Care</h3>
+            <p><strong>Cotton:</strong> Machine wash in cold water, tumble dry low. Iron while slightly damp for best results.</p>
+            <p><strong>Linen:</strong> Hand wash or gentle cycle, air dry. Iron while damp on high heat for crisp finish.</p>
+            <p><strong>Silk:</strong> Hand wash in cold water or dry clean. Never wring. Air dry away from direct heat or sunlight.</p>
+            <p><strong>Wool:</strong> Hand wash in cold water with wool-specific detergent. Lay flat to dry. Never hang wet wool.</p>
+            <p><strong>Synthetic Blends:</strong> Machine wash warm, tumble dry low. Remove promptly to minimize wrinkles.</p>
+        </div>
+
+        <div class="support-cta">
+            <h2>Still Need Help?</h2>
+            <p>Can't find what you're looking for? Our customer service team is here to assist you!</p>
+            <a href="#" class="support-btn">Contact Support</a>
+        </div>
+    </div>
+
+
+      <div class="footer_section">
+        <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <p style="color: #ccc; line-height: 1.6;">Your premier destination for fashionable clothing and accessories. Quality meets style in every piece.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Sale</a></li>
+                <li><a href="category.html">Collections</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="faq.html">Shipping Info</a></li>
+                <li><a href="faq.html">Returns & Exchanges</a></li>
+                <li><a href="faq.html">FAQs</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Newsletter</h3>
+            <p style="color: #ccc; margin-bottom: 15px;">Subscribe for updates and exclusive offers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2025 NOVA THREADS. All rights reserved.</p>
+        <div class="payment-methods">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-amex"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-apple-pay"></i>
+        </div>
+    </div>
+</footer>
+</div>
+
+    <script>
+        // Accordion functionality
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', function() {
+                const item = this.parentElement;
+                const content = item.querySelector('.accordion-content');
+                const isActive = this.classList.contains('active');
+
+                // Close all accordion items
+                accordionHeaders.forEach(h => {
+                    h.classList.remove('active');
+                    h.parentElement.querySelector('.accordion-content').style.maxHeight = null;
+                });
+
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    this.classList.add('active');
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const accordionItems = document.querySelectorAll('.accordion-item');
+
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase().trim();
+
+            accordionItems.forEach(item => {
+                const question = item.querySelector('.accordion-question').textContent.toLowerCase();
+                const answer = item.querySelector('.accordion-content-inner').textContent.toLowerCase();
+
+                if (searchTerm === '' || question.includes(searchTerm) || answer.includes(searchTerm)) {
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                    // Close item if hidden
+                    item.querySelector('.accordion-header').classList.remove('active');
+                    item.querySelector('.accordion-content').style.maxHeight = null;
+                }
+            });
+
+            // Show message if no results
+            const visibleItems = Array.from(accordionItems).filter(item => item.style.display !== 'none');
+            if (visibleItems.length === 0 && searchTerm !== '') {
+                // You could add a "no results" message here
+                console.log('No results found');
+            }
+        });
+    </script>
+</body>
+</html>
